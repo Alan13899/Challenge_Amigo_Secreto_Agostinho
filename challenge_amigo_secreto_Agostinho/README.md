@@ -1,5 +1,5 @@
 # Challenge amigo secreto
-<img width="450" height="277" alt="amigo-secreto" src="https://github.com/user-attachments/assets/1fc62cfc-5b70-486a-a9c5-d27165992016" />
+
 
 ### Funciones principales 
 
